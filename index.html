@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cappadocia Restaurant | Premium Turkish Dining</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Premium Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#"><img src="assets/LogoSVG.svg" alt="Cappadocia Logo" class="brand-logo"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Story</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#experience">Experience</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-outline" id="bookBtnNav">Reservation</button>
+                <div class="mobile-menu-icon"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cinematic Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1200">
+            <span class="subtitle-gold">Bristol's Crown Jewel</span>
+            <h1>An Authentic <br> Turkish Symphony</h1>
+            <p>Elevate your senses with a culinary journey through the heart of the Mediterranean, set in an atmosphere of unparalleled luxury.</p>
+            <div class="hero-buttons">
+                <button class="btn-solid btn-large" id="bookBtnHero">Book a Table</button>
+                <a href="#menu" class="link-explore">View Menu <i class="fas fa-long-arrow-alt-down"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section with Overlapping Images -->
+    <section id="about" class="section-padding bg-dark">
+        <div class="container layout-split">
+            <div class="split-text" data-aos="fade-right" data-aos-duration="1000">
+                <span class="subtitle-gold">Our Story</span>
+                <h2>Tradition Meets Elegance</h2>
+                <p>At Cappadocia, we believe that true Turkish dining is an art form. Our recipes have been passed down through generations, reimagined with modern flair and the finest locally-sourced ingredients in Bristol.</p>
+                <p>From the sizzle of our charcoal grill to the delicate spices of our meze, every dish is a testament to our heritage.</p>
+                <button class="btn-outline mt-4">Discover More</button>
+            </div>
+            <div class="split-images" data-aos="fade-left" data-aos-duration="1000">
+                <img src="assets/interior.png" alt="Restaurant Interior" class="img-main">
+                <img src="assets/meze.png" alt="Turkish Meze" class="img-overlap">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Menu with Luxury Grid -->
+    <section id="menu" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="subtitle-gold">Culinary Mastery</span>
+                <h2 class="text-dark-heading">Signature Selections</h2>
+            </div>
+            
+            <div class="luxury-menu-grid">
+                <!-- Item 1 -->
+                <div class="menu-item-row" data-aos="fade-up" data-aos-delay="100">
+                    <div class="menu-item-details">
+                        <div class="menu-title-row">
+                            <h3>The Sultan's Mixed Grill</h3>
+                            <span class="dotted-leader"></span>
+                            <span class="price">£28.00</span>
+                        </div>
+                        <p>Prime cuts of lamb and chicken shish, adana kebab, and tender lamb chops, slow-grilled over charcoal.</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="menu-item-row" data-aos="fade-up" data-aos-delay="200">
+                    <div class="menu-item-details">
+                        <div class="menu-title-row">
+                            <h3>Ali Nazik Elegance</h3>
+                            <span class="dotted-leader"></span>
+                            <span class="price">£22.50</span>
+                        </div>
+                        <p>Smoked eggplant puree folded with garlic yogurt, crowned with a rich, slow-cooked lamb stew.</p>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="menu-item-row" data-aos="fade-up" data-aos-delay="300">
+                    <div class="menu-item-details">
+                        <div class="menu-title-row">
+                            <h3>Cappadocia Meze Grandeur</h3>
+                            <span class="dotted-leader"></span>
+                            <span class="price">£18.00</span>
+                        </div>
+                        <p>A curated selection of hummus, tzatziki, babaganoush, and stuffed vine leaves with house-baked warm pita.</p>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="menu-item-row" data-aos="fade-up" data-aos-delay="400">
+                    <div class="menu-item-details">
+                        <div class="menu-title-row">
+                            <h3>Sea Bass Anatolia</h3>
+                            <span class="dotted-leader"></span>
+                            <span class="price">£26.50</span>
+                        </div>
+                        <p>Pan-seared Mediterranean sea bass fillet, served with saffron-infused potatoes and an olive-caper salsa.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5" data-aos="fade-up">
+                <button class="btn-solid">Download Full Menu</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer bg-dark">
+        <div class="container footer-grid">
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                <img src="assets/cappadocioLOGO.png" alt="Cappadocia Logo" class="footer-logo">
+                <p>Experience the vibrant flavors and rich traditions of the Mediterranean right in the heart of Bristol.</p>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                <h3>Contact Us</h3>
+                <p>30-34 Baldwin Street<br>Bristol BS1 1NR</p>
+                <p>Phone: 01225 461 946</p>
+                <p>Email: info@capparestaurant.co.uk</p>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                <h3>Opening Hours</h3>
+                <p>Mon - Fri: 12:00 PM - 10:00 PM</p>
+                <p>Sat - Sun: 12:00 PM - 10:00 PM</p>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Cappadocia Restaurant. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Reservation Modal -->
+    <div id="reservationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2>Secure Your Table</h2>
+                <p>An unforgettable evening awaits.</p>
+            </div>
+            <form class="reservation-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Time</label>
+                        <select required>
+                            <option value="">Select</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="19:00">7:00 PM</option>
+                            <option value="20:00">8:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Guests</label>
+                    <select required>
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-solid w-100">Confirm Reservation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
